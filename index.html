@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- Section: Web Dev I Lab | Project: Personal Portfolio Website | Page: Home -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal portfolio website showcasing profile, projects, skills, and contact information.">
+  <title>Personal Portfolio | Umesh Garg</title>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Umesh Garg</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Technical Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="hero" aria-labelledby="hero-heading">
+      <h2 id="hero-heading">Welcome to My Portfolio</h2>
+      <p>Hello! Hello! I am Umesh Garg, a student learning web development. I enjoy creating useful and accessible websites.</p>
+    </section>
+
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <img src="images/profile.svg" alt="Illustrated profile avatar" width="180" height="180">
+      <p>I am passionate about learning web development and building creative projects. I am currently improving my skills in HTML, CSS, and JavaScript.</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">My Projects</h2>
+      <ul>
+        <li>
+          <article>
+            <h3>Personal Portfolio Website</h3>
+            <p>A one-page website to introduce myself and showcase my skills and projects.</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <h3>Student To-Do List</h3>
+            <p>A simple task list concept for organizing daily study activities.</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <h3>Birthday Greeting Card</h3>
+            <p>A creative greeting-card webpage built with HTML and basic styling concepts.</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical Skills</h2>
+      <table>
+        <caption>My current technical skills and learning levels</caption>
+        <thead>
+          <tr>
+            <th scope="col">Skill</th>
+            <th scope="col">Learning Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>HTML</td><td>Beginner</td></tr>
+          <tr><td>CSS</td><td>Beginner</td></tr>
+          <tr><td>JavaScript</td><td>Learning</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <p>Use the form below to get in touch.</p>
+      <form action="mailto:gargu053@gmail.com" method="post" enctype="text/plain">
+        <p>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </p>
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </p>
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" placeholder="Enter your message" required></textarea>
+        </p>
+        <button type="submit">Send Message</button>
+      </form>
+      <p><small>Before submitting, replace gargu053@gmail.com in the form action with your own email address. Mailto forms depend on the visitor having an email application configured.</small></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Umesh Garg. All rights reserved.</p>
+    <p><a href="#main-content">Back to top</a></p>
+  </footer>
+</body>
+</html>

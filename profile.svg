@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">Profile avatar</title>
+  <desc id="desc">A simple illustrated person avatar.</desc>
+  <circle cx="90" cy="90" r="88" fill="#dbeafe"/>
+  <circle cx="90" cy="66" r="32" fill="#f2c7a5"/>
+  <path d="M58 66c0-29 16-43 35-43 22 0 34 17 31 43-8-9-17-13-31-13-12 0-24 5-35 13z" fill="#26364a"/>
+  <path d="M28 169c6-38 29-57 62-57s56 19 62 57" fill="#2563a6"/>
+  <path d="M77 115l13 17 13-17 10 54H67z" fill="#fff"/>
+  <path d="M90 132l-8 12 8 25 8-25z" fill="#c94b54"/>
+</svg>
